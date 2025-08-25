@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+img {
+    height: 200px;
+}
+
+button {
+    color: #ffffff;
+    background-color: #C51111;
+    border-radius: 6px;
+    border: none;
+    padding: 10px 20px;
+    width: 200px;
+    height: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 60px;
+}
+
+button:hover {
+    background-color: #ffffff;
+    color: #C51111;
+    transition: 0.5s ease-in-out;
+    height: 53px;
+}
+
+.mario {
+    height: 500px;
+}
+
+body {
+    height: 100vh;
+}
+
+.container {
+    width: 40%;
+    color: #ffffff;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.caixa-video {
+    position: fixed;
+    z-index: -1;
+    top: 0;
+
+}
+
+video {
+    min-height: 100%;
+    min-width: 100%;
+    position: fixed;
+    top: 0;
+}
+
+.caixa-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px;
+    height: 100vh;
+}
+
+.mascara {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    top: 0;
+    z-index: -1;
+}
+
+.whatsapp {
+    height: 100px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 40px;
+    cursor: pointer;
+}
+
+.header img {
+    height: 60px;
+}
+
+.header a {
+    color: #ffffff;
+    font-size: 17px;
+}
+
+.header a:hover {
+    color: #C51111;
+    font-size: 25px;
+    transition: 0.5s ease-in-out;
+}
+
+.formulario {
+    background-color: #07050583;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    position: fixed;
+    top: 50px;
+    left: 50px;
+    padding: 25px;
+    border-radius: 15px;
+    top: 30%;
+    left: -300px;
+    transition: left 1s ease-in-out;
+}
+
+input {
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 5px;
+    outline-color: blue;
+}
+
+textarea {
+    height: 100px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 5px;
+    outline-color: blue;
+}
+
+.mascara-formulario {
+    visibility: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    transition: visibility 1s ease-in-out;
+}
+
+@media(max-width: 1100px) {
+    .container {
+        width: 100%;
+        padding: 20px;
+        height: auto;
+        justify-content: flex-start;
+    }
+
+    p {
+        display: none; /* Esconde o parágrafo em telas menores */
+    }
+
+    .caixa-conteudo {
+        flex-direction: column;
+        align-items: center;
+        padding: 50px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .button-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+    }
+
+    .bloco {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;    
+    }
+
+    .mario {
+        height: 300px;
+       width: auto;
+    }
+
+    .header {
+        margin: 30px;
+        display: flex;
+        margin-left: 50px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header img {
+        display: none; /* Esconde a imagem do header em telas menores */
+    }
+
+    .formulario {
+        left: -200px; /* Ajuste para telas menores */
+    }
+}
+/* 
+Inicial
+top:30%;
+left: -300px;
+
+Final
+top:30%;
+left: 50%;
+transform: translateX(-50%);
+A animação de transição é feita com a propriedade transition no CSS.
+*/
